@@ -7,7 +7,7 @@ public class Son extends Father {
 //		s1.atm();
 		s1.bike();
 		s1.car();
-		s1.cycle();
+		s1.bicycle();
 	}
 
 }
